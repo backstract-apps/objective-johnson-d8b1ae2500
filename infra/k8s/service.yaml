@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: objective-johnson-d8b1ae2500-srv
+spec:
+  selector:
+    app: objective-johnson-d8b1ae2500
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
